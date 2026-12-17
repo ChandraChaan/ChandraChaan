@@ -4,13 +4,13 @@
 
 <br />
 
-<a href="https://chandrachaan.com/"><b>Website</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/chandra-obulareddy"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="#where-ive-worked"><b>Where I've worked</b></a> &nbsp;·&nbsp; <a href="#things-for-other-developers"><b>For developers</b></a> &nbsp;·&nbsp; <a href="#open-source"><b>Open source</b></a> &nbsp;·&nbsp; <a href="#the-small-apps"><b>Apps</b></a>
+<a href="https://chandrachaan.com/"><b>Website</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/chandra-obulareddy"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="https://play.google.com/store/apps/developer?id=ChandraChaan+Apps"><b>Google Play</b></a> &nbsp;·&nbsp; <a href="https://www.youtube.com/@originalmorals"><b>YouTube</b></a> &nbsp;·&nbsp; <a href="#where-ive-worked"><b>Where I've worked</b></a> &nbsp;·&nbsp; <a href="#things-for-other-developers"><b>For developers</b></a> &nbsp;·&nbsp; <a href="#open-source"><b>Open source</b></a> &nbsp;·&nbsp; <a href="#the-small-apps"><b>Apps</b></a>
 
 </div>
 
 <br />
 
-I'm Chandra, a **Principal Software Engineer (Mobile) at [mPokket](https://www.mpokket.in/)** in Bangalore. I lead the Flutter work on **SkillZi**, a learning and rewards app used by 100K+ people.
+I'm Chandra ObulaReddy Dumpala (ChandraChaan), a **Principal Software Engineer (Mobile)** in Bangalore. I lead the Flutter work on a learning and rewards app used by 100K+ people.
 
 In 8+ years across **FinTech, HealthTech, EdTech and HRMS**, I've led teams of up to 15 engineers (Flutter teams of up to 8), taken an AWS digital health platform from concept to MVP as Technical Architect, and shipped apps that held 99.8%+ crash-free users.
 
@@ -20,7 +20,7 @@ I go deepest on Flutter architecture, **Bluetooth LE and wearables**, payments a
 
 ## Where I've worked
 
-- **Apr 2026 to now · Principal Software Engineer (Mobile), mPokket.** I lead **SkillZi**, an AI-powered learning and rewards app for 100K+ users, with in-app purchases, referrals, SSL pinning and secure video streaming.
+- **Apr 2026 to now · Principal Software Engineer (Mobile).** I lead an AI-powered learning and rewards app for 100K+ users, with in-app purchases, referrals, SSL pinning and secure video streaming.
 - **Sep 2025 to Apr 2026 · Technical Architect, SEWB** (via Cosmos Media). I took an **AWS digital health platform** from concept to MVP, with AI features and HealthKit, Google Fit, Fitbit and Samsung Health integrations.
 - **Jun 2022 to Sep 2025 · Senior Software Engineer, SoftDEL Systems.** I worked on **MSA Safety XS Connect** (BLE hardware through native Java and Swift bridged to Flutter), the **Lochinvar** PWA and apps, **KONE** and **Asset Vantage**.
 - **Feb 2021 to Jun 2022 · Mobile Lead, Reliance Industries.** I led the Flutter team for **People First** (HRMS), **Sunstone** (EdTech, 100K+ students) and **Plus Pin Pharma**, with Paytm, Stripe and Razorpay integrations.
